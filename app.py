@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 from statsmodels.tsa.statespace.sarimax import SARIMAX
 
-DATA_FILE = Path(__file__).parent / "cpi.csv"
+DATA_FILE = Path(__file__).parent / "TSP_Data.csv"
 COLS = ["Rural", "Urban", "Combined"]
 
 st.set_page_config(page_title="Food CPI Forecast", layout="wide")
